@@ -10,4 +10,5 @@
 ### 👉 [RISC 포트폴리오 PDF 보기](https://roksup85.github.io/portfolio/RISC16_RTL-to-GDS_v36.pptx.pdf)
 
 시스템 반도체 설계 인력 양성 과정 (RTL to GDS2) (청주대학교 산학협력단 · 2026. 04 ~ 2026. 11)
+
 **양금섭** · Roksup85@gmail.com
